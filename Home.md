@@ -1,1 +1,1 @@
-Welcome to the checkpoint1 wiki!
+Welcome to the Inverted Index wiki!
